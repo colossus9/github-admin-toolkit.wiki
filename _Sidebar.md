@@ -8,3 +8,4 @@
 
 - [getContributors](https://github.com/colossus9/github-admin-toolkit/wiki/getContributors)
 - [getRecentTraffic](https://github.com/colossus9/github-admin-toolkit/wiki/getRecentTraffic)
+- [listUserForks](https://github.com/colossus9/github-admin-toolkit/wiki/listUserForks)
