@@ -17,5 +17,3 @@ To run **getRecentTraffic**:
     ```
     ./github-admin-toolkit.sh --server github.com --owner git --repo git getRecentTraffic
     ```
-
-Remember to use the **help** option with `-h|--help` for a list of additional options you may wish to try, including **proxy** `-p|--proxy` and **debug** `-d|--debug` modes.
