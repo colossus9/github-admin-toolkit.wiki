@@ -1,6 +1,6 @@
 # Important Links
 
-- [Readme (Project Summary)[https://github.com/colossus9/github-admin-toolkit/blob/master/README.md]
+- [Readme (Project Summary)](https://github.com/colossus9/github-admin-toolkit/blob/master/README.md)
 - [How to Contribute](https://github.com/colossus9/github-admin-toolkit/blob/master/CONTRIBUTING.md)
 - [Issues List](https://github.com/colossus9/github-admin-toolkit/issues)
 
